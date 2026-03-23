@@ -1,0 +1,120 @@
+{
+  "design_system": {
+    "brand_identity": {
+      "name": "Sanjeevini Health Care Services",
+      "core_values": ["Trust", "Compassion", "Professionalism", "Accessibility"],
+      "tone": "Professional, Caring, Reliable, Urgent (when needed)",
+      "theme_mode": "light",
+      "primary_color": "#1E3A8A",
+      "secondary_color": "#E31E24"
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Manrope, sans-serif",
+        "body": "Inter, sans-serif"
+      },
+      "scale": {
+        "h1": "text-4xl font-bold tracking-tight md:text-5xl",
+        "h2": "text-3xl font-bold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-slate-600",
+        "caption": "text-sm text-slate-500"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#1E3A8A",
+          "foreground": "#FFFFFF",
+          "50": "#eff6ff",
+          "100": "#dbeafe",
+          "500": "#3b82f6",
+          "900": "#1e3a8a"
+        },
+        "secondary": {
+          "DEFAULT": "#E31E24",
+          "foreground": "#FFFFFF",
+          "50": "#fef2f2",
+          "100": "#fee2e2",
+          "500": "#ef4444",
+          "900": "#7f1d1d"
+        },
+        "background": "#F8FAFC",
+        "surface": "#FFFFFF",
+        "text": {
+          "primary": "#0F172A",
+          "secondary": "#475569",
+          "muted": "#94A3B8"
+        },
+        "success": "#10B981",
+        "warning": "#F59E0B"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-4 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "card_padding": "p-6"
+    },
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.08)]",
+      "card_hover": "shadow-[0_8px_24px_rgba(30,58,138,0.12)]",
+      "button": "shadow-md hover:shadow-lg transition-shadow"
+    },
+    "border_radius": {
+      "card": "rounded-xl",
+      "button": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#1E3A8A] text-white hover:bg-[#1E3A8A]/90 rounded-full px-6 py-3 font-semibold shadow-md transition-all active:scale-95",
+      "secondary": "bg-white text-[#1E3A8A] border-2 border-[#1E3A8A] hover:bg-[#eff6ff] rounded-full px-6 py-3 font-semibold transition-all active:scale-95",
+      "urgent": "bg-[#E31E24] text-white hover:bg-[#c51a1f] rounded-full px-6 py-3 font-bold shadow-md animate-pulse-slow"
+    },
+    "cards": {
+      "service_card": "bg-white rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 overflow-hidden group",
+      "feature_card": "bg-slate-50 rounded-lg p-6 border border-slate-200"
+    },
+    "inputs": {
+      "default": "flex h-12 w-full rounded-md border border-input bg-white px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E3A8A] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "layout_strategies": {
+    "mobile_first": {
+      "navigation": "Bottom navigation bar on mobile (Home, Services, Book, Profile), Top navbar on desktop.",
+      "sticky_cta": "Sticky 'Call Now' or 'Book Service' button at bottom of screen on service detail pages."
+    },
+    "grids": {
+      "services": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+      "features": "grid grid-cols-1 md:grid-cols-3 gap-8"
+    }
+  },
+  "image_urls": {
+    "hero": "https://images.unsplash.com/photo-1765896387387-0538bc9f997e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxudXJzZSUyMGNhcmluZyUyMGZvciUyMGVsZGVybHklMjBwYXRpZW50JTIwaG9tZXxlbnwwfHx8fDE3NzQyNDQxNDV8MA&ixlib=rb-4.1.0&q=85",
+    "services": {
+      "patient_care": "https://images.pexels.com/photos/7345459/pexels-photo-7345459.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "pregnancy_care": "https://images.pexels.com/photos/7155198/pexels-photo-7155198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "baby_care": "https://images.unsplash.com/photo-1770872938224-8e88ab44fe66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NDh8MHwxfHNlYXJjaHwzfHxuZXdib3JuJTIwYmFieSUyMGNhcmUlMjBtb3RoZXJ8ZW58MHx8fHwxNzc0MjQ0MTQ3fDA&ixlib=rb-4.1.0&q=85",
+      "senior_citizen": "https://images.unsplash.com/photo-1758691462321-9b6c98c40f7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwxfHxkb2N0b3IlMjB2aXNpdCUyMGhvbWUlMjBjb25zdWx0YXRpb258ZW58MHx8fHwxNzc0MjQ0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+      "tracheostomy_care": "https://images.pexels.com/photos/6753269/pexels-photo-6753269.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "bed_rest_care": "https://images.unsplash.com/photo-1708461859488-2a0c081ff826?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxudXJzZSUyMGNhcmluZyUyMGZvciUyMHBhdGllbnQlMjBpbiUyMGJlZCUyMGhvbWUlMjBtZWRpY2FsfGVufDB8fHx8MTc3NDI0NDE2MHww&ixlib=rb-4.1.0&q=85",
+      "mental_health": "https://images.pexels.com/photos/3958468/pexels-photo-3958468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "doctor_at_home": "https://images.pexels.com/photos/7653119/pexels-photo-7653119.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "physiotherapy": "https://images.unsplash.com/photo-1650044252595-cacd425982ff?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwzfHxwaHlzaW90aGVyYXB5JTIwc2Vzc2lvbiUyMGhvbWV8ZW58MHx8fHwxNzc0MjQ0MTQ2fDA&ixlib=rb-4.1.0&q=85",
+      "house_maid": "https://images.unsplash.com/photo-1758273705601-50b1b61f7e6c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxob3VzZSUyMG1haWQlMjBjbGVhbmluZyUyMGxpdmluZyUyMHJvb218ZW58MHx8fHwxNzc0MjQ0MTYyfDA&ixlib=rb-4.1.0&q=85",
+      "couple_care": "https://images.unsplash.com/photo-1758686253677-d3af6c15186e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxlbGRlcmx5JTIwY291cGxlJTIwc2l0dGluZyUyMHRvZ2V0aGVyJTIwaGFwcHklMjBob21lfGVufDB8fHx8MTc3NDI0NDE2Mnww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "universal_guidelines": [
+    "Use 'Manrope' for all headings to give a modern, friendly but professional look.",
+    "Use 'Inter' for body text for maximum readability on mobile.",
+    "Primary Color #1E3A8A should be used for main headers, active states, and primary buttons.",
+    "Secondary Color #E31E24 should be used sparing for 'Emergency' or 'Book Now' calls to action.",
+    "Ensure all touch targets are at least 44px height for mobile accessibility.",
+    "Use adequate whitespace (p-4 to p-8) to prevent clutter, especially on the dashboard.",
+    "Forms must use Shadcn UI components with proper validation states.",
+    "All interactive elements must have data-testid attributes.",
+    "Do not use transparent backgrounds for text overlays; use a white card with shadow or a dark overlay with white text."
+  ]
+}
